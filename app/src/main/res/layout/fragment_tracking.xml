@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Device Tracking"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Live location data from paired devices"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:textColor="#666666"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- NEW: Your Location Card (Guardian/Ward's own location) -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp">
+
+            <TextView
+                android:id="@+id/my_location_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 YOUR LOCATION\n\nWaiting for GPS fix..."
+                android:textSize="14sp"
+                android:fontFamily="monospace"
+                android:padding="16dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:background="#E8F5E9"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Section Divider -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TRACKED DEVICES"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1976D2"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/no_data_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No devices tracked yet.\nStart the tracking service and wait for data."
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="#999999"
+            android:layout_marginTop="32dp"
+            android:visibility="visible"/>
+
+        <LinearLayout
+            android:id="@+id/tracking_list_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <com.example.kith_final2.RadarView
+        android:id="@+id/radar_view"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:layout_marginBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="200dp">
+
+        <TextView
+            android:id="@+id/radar_info_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading radar data..."
+            android:textSize="14sp"
+            android:textColor="#000000"
+            android:padding="8dp"
+            android:background="#F5F5F5"
+            android:fontFamily="monospace" />
+
+    </ScrollView>
+
+</LinearLayout>
